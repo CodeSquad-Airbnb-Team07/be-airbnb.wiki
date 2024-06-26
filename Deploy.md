@@ -1,5 +1,0 @@
-## Spring
-
-## React
-
-## Nginx configuration
